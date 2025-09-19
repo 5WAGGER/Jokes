@@ -4,6 +4,23 @@ import Joke from './Joke'
 export default function App() {
   return (
     <div id="joke">
+
+
+      <Joke
+        setup="Are you a trash?" 
+        punchline="Because I wanna take you out!"
+
+        isGood={true}
+      />
+
+
+      <Joke
+        setup="Yo momma so ugly" 
+        punchline="That she makes onions cry."
+        isGood={true}
+      />
+
+
       <Joke
         setup="I got my daughter a fridge for her birthday." 
         punchline=" I can't wait to see her face light up when she opens it."
@@ -12,12 +29,7 @@ export default function App() {
       />
 
       
-      <Joke
-        setup="How did the hacker escape the police?" 
-        punchline=" He just ransomware!"
-
-        isGood={true}
-      />
+      
 
       <Joke
         setup="Why don't pirates travel on mountain roads?" 
@@ -36,6 +48,8 @@ they always take things literally."
         comments={0}
         
         />
+
+
 
     
       </div>
